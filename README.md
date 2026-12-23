@@ -109,9 +109,9 @@ The details are in the [technical documentation](docs/README.md).
 
 ## Status
 
-Version 2.0 has played on the author's real UV-5RH, and a phone recording of it showed how the speaker really behaves.
-Version 2.1 was rebuilt around those measurements. It plays the whole song in the emulator without losing a frame or a note;
-a run of v2.1 on a real radio has not been recorded yet. Reports are welcome in the
+**Version 2.1 plays on the author's real UV-5RH.** Its sound was rebuilt around a phone recording of version 2.0, which showed
+how the speaker really behaves. In the emulator it plays the whole song without losing a frame or a note. Nobody has reported
+on other radios yet; reports are welcome in the
 [issues](https://github.com/Remus322/uv5rh-bad-apple/issues).
 
 ## How it was made

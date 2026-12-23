@@ -72,4 +72,4 @@ instruction:
 - Uploading `badapple.img` takes 2 minutes 24 seconds.
 - The C decoder and the Python reference give the same picture in every frame of the video.
 
-These are emulator results. A run of v2.1 on a real radio has not been recorded yet.
+These are emulator results. Player v2.1 has also played on the author's real UV-5RH, but no measurements were taken there.
