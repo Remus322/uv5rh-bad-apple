@@ -1,0 +1,11 @@
+# upload.py (all you need to play the ready-made file)
+pyserial
+# making your own video file (also needs ffmpeg)
+numpy
+# tests only
+pillow
+unicorn
+pyelftools
+capstone
+ziglang
+matplotlib

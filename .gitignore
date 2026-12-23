@@ -1,0 +1,38 @@
+# media and everything made from it: never commit
+media/
+*.img
+*.mp4
+*.mkv
+*.webm
+*.gif
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.mid
+*.midi
+*.wav
+*.bats3
+*.bats
+leds.bin
+align_cache.json
+*.npy
+*.npz
+*.f32
+
+# firmware files live on the Releases page
+*.BF
+*.bin
+
+# build and test output
+/build/
+fw/build*/
+!fw/build.ps1
+test/out*/
+test/codec/out/
+*.elf
+*.o
+*.map
+*.exe
+__pycache__/
+*.pyc
